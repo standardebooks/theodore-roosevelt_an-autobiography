@@ -78,8 +78,8 @@
 		<link href="https://en.wikipedia.org/wiki/Gari_Melchers" refines="#artist-3" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n83191741.html" refines="#artist-3" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist-3" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Dagny Wilson</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Wilson, Dagny</meta>
+		<dc:contributor id="transcriber-1">Dagny</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Dagny</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">John Bickers</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Bickers, John</meta>
